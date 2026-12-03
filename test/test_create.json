@@ -1,0 +1,15 @@
+{
+  "request":"http://localhost:3441/api/basesize",
+  "schedule":{
+    "connect": "{\"backAPI\": \"https://api.example.com\", \"user\": \"admin\", \"password\": \"secret\"}",
+    "path": "/files",
+    "file": "*.csv",
+    "profile_id": 1,
+    "autoload": true,
+    "plan": {
+      "schedule": ["0 12 * * *", "0 15 * * *"],
+      "startTime": "12:00",
+      "type": "schedule"
+    }
+  }
+}

@@ -1,0 +1,43 @@
+{
+    "FixedFileInfo": {
+        "FileVersion": {
+            "Major": 4,
+            "Minor": 10,
+            "Patch": 14,
+            "Build": 0
+        },
+        "ProductVersion": {
+            "Major": 4,
+            "Minor": 10,
+            "Patch": 14,
+            "Build": 0
+        },
+        "FileFlagsMask": "3f",
+        "FileFlags ": "00",
+        "FileOS": "040004",
+        "FileType": "01",
+        "FileSubType": "00"
+    },
+    "StringFileInfo": {
+        "Comments": "Biplane File Picker",
+        "CompanyName": "Biplane LLC",
+        "FileDescription": "Biplane File Picker",
+        "FileVersion": "4.10.14",
+        "InternalName": "biplane24http",
+        "LegalCopyright": "Copyright (C) 2026 Biplane LLC",
+        "LegalTrademarks": "",
+        "OriginalFilename": "filepicker",
+        "PrivateBuild": "Biplane File Picker",
+        "ProductName": "Biplane File Picker",
+        "ProductVersion": "4.10.14",
+        "SpecialBuild": "Biplane File Picker"
+    },
+    "VarFileInfo": {
+        "Translation": {
+            "LangID": "0409",
+            "CharsetID": "04B0"
+        }
+    },
+    "IconPath": "",
+    "ManifestPath": ""
+}
